@@ -1,0 +1,20 @@
+{
+  "name": "Your Name",
+  "contact": "City, Country | email@example.com | LinkedIn | GitHub",
+  "headline_base": "AI Automation | Python | Operations",
+  "summary_base": "Replace with a truthful summary based only on your own experience.",
+  "skills_groups": {
+    "Programming": [
+      "Python",
+      "SQL"
+    ],
+    "Automation": [
+      "n8n",
+      "workflow design"
+    ]
+  },
+  "experience": [],
+  "projects": [],
+  "education": [],
+  "certifications": []
+}

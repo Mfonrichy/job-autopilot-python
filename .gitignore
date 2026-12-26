@@ -1,0 +1,6 @@
+.env
+profile.json
+seen_jobs.json
+jobs.csv
+*.pdf
+__pycache__/
